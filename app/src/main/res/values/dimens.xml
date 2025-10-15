@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="large_text">36sp</dimen>
+    <dimen name="medium_text">20sp</dimen>
+    <dimen name="small_text">16sp</dimen>
+    <dimen name="button_spacing">8dp</dimen>
+</resources>

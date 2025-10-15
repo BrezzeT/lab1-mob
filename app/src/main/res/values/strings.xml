@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Годинник</string>
+
+    <string name="title_clock">Поточний час</string>
+    <string name="btn_open_timer">Таймер</string>
+    <string name="btn_open_settings">Налаштування</string>
+
+    <string name="title_settings">Часовий пояс</string>
+    <string name="label_timezone">Часовий пояс</string>
+    <string name="btn_confirm">Підтвердити</string>
+
+    <string name="title_timer">Таймер</string>
+    <string name="btn_start">Старт</string>
+    <string name="btn_stop">Стоп</string>
+    <string name="btn_pause">Пауза</string>
+    <string name="btn_resume">Продовжити</string>
+    <string name="btn_lap">Коло</string>
+</resources>
